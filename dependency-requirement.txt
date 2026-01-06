@@ -1,0 +1,56 @@
+npm i express                # Install Express
+npm i mongoose               # Install Mongoose
+npm i jsonwebtoken           # Install JSON Web Token library
+npm i fs                     # Install file system module (fs)
+npm i dotenv                 # Install dotenv for environment variables
+npm i winston                # Install Winston for logging (includes createLogger, transports, formats)
+npm i winston-mongodb        # Install Winston transport for MongoDB
+npm i nodemon                # Install Nodemon for keeping server up 
+npm i bcryptjs               # Install bcryptjs to hash the password
+npm i multer                 # Install multer to store the images
+npm i winston-mongo          # Install winston-mongo to created logs and add it in mongoDB
+
+
+npm i express mongoose jsonwebtoken fs dotenv winston winston-mongodb nodemon bcryptjs multer winston-mongo
+
+
+-------------------------USER CRUD-------------------------------------
+
+POST api/users                    -    add new user
+PUT  api/users/:id                -     update user by id
+GET api/users                       -     get all user
+GET api/users/:id                 -     get each user details
+
+-------------------------Product CRUD-----------------------------------
+
+GET api/products.                       - get all products
+GET api/products/:id                  -    get products by id
+POST api/products add              -  new products
+PUT api/products/:id                   -  update products by id
+DELETE api/products/:id            -   remove products by id
+GET api/products/published      -  find all published products
+GET api/products?name=           -  find all products by name
+GET api/products/:userId    -    get all products by user id
+
+
+
+
+PostMan Raw JSON
+
+https://user-product-api-nb1x.onrender.com/api/users/signup
+{
+    "name": "navin",
+    "email": "navin22338@gmail.com",
+    "password": "12345678",
+    "phone": "8828357179",
+    "address": "Sector 20, Vashi"
+}
+
+
+https://user-product-api-nb1x.onrender.com/api/users/login
+
+{
+    "email": "----------------@gmail.com",
+    "password": "------------"
+}
+
